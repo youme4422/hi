@@ -1,0 +1,16 @@
+{
+  "name": "hi",
+  "version": "1.0.0",
+  "description": "死了么 초기 프로젝트",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node scripts/build.js",
+    "lint": "node scripts/lint.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
