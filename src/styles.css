@@ -1,0 +1,58 @@
+:root {
+  font-family: "Noto Sans KR", system-ui, sans-serif;
+  color: #111827;
+  background-color: #f9fafb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.app {
+  width: min(92vw, 460px);
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.08);
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin: 10px 0 20px;
+  color: #4b5563;
+}
+
+.status-card {
+  border-radius: 10px;
+  background: #f3f4f6;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+#primary-action {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: #2563eb;
+  cursor: pointer;
+}
+
+#primary-action:hover {
+  background: #1d4ed8;
+}
